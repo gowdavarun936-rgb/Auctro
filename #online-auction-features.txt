@@ -1,0 +1,318 @@
+**complete feature breakdown of Bazaar Auction Platform**, organized clearly by **User (Seller), Buyer (Bidder), and Admin** roles.
+
+----------------------------
+# 👤 USER (Seller) FEATURES
+----------------------------
+> A user can act as a seller (ad owner) and also as a buyer (bidder).
+
+## 📝 Ad Listing Management
+
+* Create auction listing
+* Set:
+
+  * Starting bid amount
+  * Minimum bid increment
+  * Auction end date
+* Upload multiple product images
+* Edit listing
+* Delete listing
+* View listing status (active, ended, sold)
+* View bidders on their ads
+* Track winning bidder
+----------------------------
+
+
+----------------------------
+## 🎯 Bidding (as Buyer)
+----------------------------
+* Place bids on auctions
+* View:
+
+  * Current highest bid
+  * Minimum increment
+* Get notified when:
+
+  * Outbid
+  * Won auction
+* View bidding history
+* Track bid status (active, lost, won)
+----------------------------
+
+----------------------------
+## 💵 Payment (After Winning)
+----------------------------
+* Pay for winning auction
+* Integrated with:
+
+  * Paystack
+  * Flutterwave
+* Secure checkout
+* View payment history
+* Payment status tracking
+----------------------------
+
+
+----------------------------
+## 💳 Payout Method
+----------------------------
+* Add payout method
+* Edit payout details
+* Delete payout method
+* View payout method status
+----------------------------
+
+----------------------------
+## 🤑 Payout Requests
+----------------------------
+* Request payout for sold items
+* Track payout status:
+
+  * Pending
+  * Approved
+  * Rejected
+  * Paid
+* View payout history
+----------------------------
+
+----------------------------
+## 📚 Blog Interaction
+----------------------------
+* View blog posts
+* Comment on blog posts
+* Edit own comments
+* Delete own comments
+----------------------------
+
+----------------------------
+## 💬 Comment System
+----------------------------
+* Post comments
+* Reply (if threaded)
+* Manage own comments
+----------------------------
+
+
+----------------------------
+## 👥 Account Management
+----------------------------
+* Update profile details
+* Change password
+* Delete account
+* View account information
+----------------------------
+
+----------------------------
+## 📊 User Analytics Dashboard
+----------------------------
+* Total ads posted
+* Total bids placed
+* Auctions won
+* Earnings
+* Payout history overview
+* Activity insights
+----------------------------
+
+----------------------------
+## 📤 Support Tickets
+----------------------------
+* Create support ticket
+* View ticket history
+* Track ticket status
+* Reply to admin responses
+----------------------------
+
+----------------------------
+## 🔎 Multi-Model Search
+----------------------------
+* Search across:
+
+  * Ads
+  * Bids
+  * Media
+  * Users
+* Single unified search bar
+----------------------------
+
+----------------------------
+# 🛒 BUYER (Bidder) FEATURES
+----------------------------
+> Buyer is essentially a user who participates in auctions.
+
+## Auction Participation
+
+* Browse active auctions
+* View auction details
+* View seller information
+* Place competitive bids
+* Auto bid validation (minimum increment rule)
+
+## Auction Status Tracking
+
+* See:
+
+  * Highest bid
+  * Remaining auction time
+* Email notification on:
+
+  * Outbid
+  * Auction win
+
+## Payment Handling
+
+* Secure payment gateway integration
+* Payment confirmation
+* View invoice / transaction history
+
+## Dashboard Features
+
+* Active bids
+* Won auctions
+* Lost auctions
+* Payment status
+
+
+----------------------------
+# 🛠 ADMIN FEATURES
+----------------------------
+## 📝 Ad Management
+
+* View all ads
+* Edit any ad
+* Delete ads
+* Monitor auction status
+* Moderate inappropriate listings
+----------------------------
+
+----------------------------
+## 🎯 Bid Management
+----------------------------
+* View all bids
+* Monitor suspicious bidding
+* Track highest bidders
+* Auction oversight
+----------------------------
+
+----------------------------
+## 📚 Blog CMS Management
+----------------------------
+* Create blog posts
+* Edit blog posts
+* Delete blog posts
+* Publish/unpublish posts
+----------------------------
+
+----------------------------
+## 💬 Comment Moderation
+----------------------------
+* View all comments
+* Approve / disapprove comments
+* Delete inappropriate comments
+----------------------------
+
+----------------------------
+## 💵 Payment Management
+----------------------------
+* View all transactions
+* Monitor payment status
+* Verify successful payments
+* Handle failed payments
+----------------------------
+
+----------------------------
+## 💳 Payout Method Management
+----------------------------
+* View user payout methods
+* Approve payout methods (if applicable)
+* Remove invalid payout methods
+----------------------------
+
+----------------------------
+## 🤑 Payout Management
+----------------------------
+* View payout requests
+* Approve payouts
+* Reject payouts
+* Mark payouts as paid
+* Track payout history
+----------------------------
+
+----------------------------
+## 📝 User Management
+----------------------------
+* View all users
+* View user details
+* Delete users
+* Trigger password reset
+* Manage user roles (if role-based)
+----------------------------
+
+----------------------------
+## 👥 Admin Account Management
+----------------------------
+* Update profile
+* Change password
+* Secure admin access
+----------------------------
+
+
+----------------------------
+## 📊 Admin Analytics Dashboard
+----------------------------
+* Total users
+* Total ads
+* Total bids
+* Total comments
+* Revenue tracking
+* Platform growth metrics
+----------------------------
+
+----------------------------
+## 📤 Support Ticket Management
+----------------------------
+* View all tickets
+* Respond to users
+* Close tickets
+* Update ticket status
+----------------------------
+
+----------------------------
+## 🔎 Advanced Multi-Model Search
+----------------------------
+* Global search across:
+
+  * Users
+  * Ads
+  * Bids
+  * Media
+  * Comments
+----------------------------
+
+----------------------------
+# 🔐 System-Level / Automated Features
+----------------------------
+* Auction auto-close on end date
+* Automatic winner selection
+* Email notifications
+* Secure authentication system
+* Role-based dashboards
+* Real-time bidding validation
+* Payment verification workflow
+* Payout approval workflow
+----------------------------
+
+----------------------------
+# 🎯 Summary
+----------------------------
+Bazaar Auction Platform provides:
+
+* Full auction lifecycle management
+* Secure bidding & payment processing
+* Seller payout system
+* Admin moderation & analytics
+* Blog CMS with comments
+* Support ticket system
+* Unified search system
+----------------------------
+
+
+It supports a complete **auction marketplace ecosystem** covering sellers, buyers, and administrators in one integrated system.

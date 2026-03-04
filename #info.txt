@@ -1,0 +1,97 @@
+
+php artisan serve
+http://127.0.0.1:8000/
+----------------------
+
+DB url:-
+http://localhost/adminer/?username=root&db=auctro
+
+
+--------------------------------
+admin url:-
+--------------------------------
+http://127.0.0.1:8000/admin/login
+admin@example.com
+varun1818
+--------------------------------
+
+paystak dashboar:-
+https://dashboard.paystack.com/?source=post_page---------------------------#/login
+
+-----------------------
+seller
+-----------------------
+ksahibealam@gmail.com
+Alam@786
+
+
+
+
+
+
+
+
+
+
+----------------------
+http://127.0.0.1:8000/test-mail
+
+
+
+
+Note: To verify alway logout from current session
+http://localhost:8000/verify-email/70d3064543b00c7bd37aab960a6f5629099ce6ea55705a7d2cc3e521e2b6d86e393937303434343936397340676d61696c2e636f6d31373731373633383536
+
+php artisan serve
+
+php artisan storage:link
+
+php artisan config:clear
+php artisan cache:clear
+
+
+
+
+
+
+Here’s a more detailed but still WhatsApp-friendly version:
+
+---
+
+🚀 *Bazaar – Complete Online Auction Platform*
+
+An advanced auction marketplace with powerful features for **Seller, Buyer & Admin** 👇
+
+👤 *Seller (User)*
+• Create auction listings (starting price, bid increment, end date)
+• Upload product images
+• Manage/edit/delete ads
+• View bidders & highest bids
+• Receive payment after auction win
+• Add payout methods
+• Request & track payouts
+• View earnings & analytics
+
+🛒 *Buyer*
+• Browse active auctions
+• Place competitive bids
+• Real-time highest bid tracking
+• Email notification if outbid or won
+• Secure payments via Paystack & Flutterwave
+• Track bid & payment history
+
+🛠 *Admin*
+• Manage all users, ads & bids
+• Approve/reject payouts
+• Monitor all payments
+• Blog & comment management (CMS)
+• View platform analytics (users, ads, revenue)
+• Handle support tickets
+• Global multi-model search system
+
+✨ Extra Features:
+• Automatic auction close & winner selection
+• Secure authentication
+• User & Admin dashboards
+• Blog system with comments
+• Support ticket system
